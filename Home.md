@@ -18,13 +18,19 @@ Speedometer (kph or mph)
 Tachometer (rpm)
 Up to six gauges depending on dashboard space.
    Currently (October 2016) implemented:
+
       Voltmeter
+
       Fuel Level meter
+
       Oil Pressure meter
+
       Coolant Temperature meter
 
    WIP
+
       Boost/Vacuum gauge
+
       EGT (exhaust gas temperature)
 
 
