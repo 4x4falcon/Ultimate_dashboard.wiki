@@ -15,7 +15,9 @@ Open source code to drive an Arduino (mega, uno or nano) vehicle dashboard.
 Includes:
 
 Speedometer (kph or mph)
+
 Tachometer (rpm)
+
 Up to six gauges depending on dashboard space.
    Currently (October 2016) implemented:
 
