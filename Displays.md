@@ -1,0 +1,22 @@
+Gauge displays.
+
+Sparkfun opensegment displays
+
+Can be:
+
+   Red
+   Green
+   White
+   Yellow
+   Blue
+
+
+Speedo is usually [20mm Opensegment](https://www.sparkfun.com/products/11647) 
+
+![Opensegment Blue](https://cdn.sparkfun.com//assets/parts/7/7/2/6/Blue.jpg)
+
+Tacho and other gauges is [9mm Opensegment](https://www.sparkfun.com/products/11442)
+
+![7-Segment Blue](https://cdn.sparkfun.com//assets/parts/3/2/1/2/09481-04.jpg)
+
+
